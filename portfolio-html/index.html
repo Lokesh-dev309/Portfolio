@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokesh Kumar - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Grid Background -->
+    <div class="grid-background"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <button class="header-logo" onclick="scrollToSection('home')">
+                    LOKESH.DEV
+                </button>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <button class="nav-link" data-section="home">HOME</button>
+                    <button class="nav-link" data-section="about">ABOUT</button>
+                    <button class="nav-link" data-section="projects">PROJECTS</button>
+                    <button class="nav-link" data-section="contact">CONTACT</button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileNav">
+                <button class="nav-link" data-section="home">HOME</button>
+                <button class="nav-link" data-section="about">ABOUT</button>
+                <button class="nav-link" data-section="projects">PROJECTS</button>
+                <button class="nav-link" data-section="contact">CONTACT</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">LOKESH KUMAR</h1>
+                    <div class="hero-subtitle">Full Stack Developer</div>
+                    <p class="hero-description">BTech CSE Student & MERN Stack Developer</p>
+
+                    <!-- Contact Links -->
+                    <div class="hero-links">
+                        <a href="mailto:lokeshnigam04@gmail.com" class="hero-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>EMAIL</span>
+                        </a>
+                        <a href="tel:+917827464742" class="hero-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>CALL</span>
+                        </a>
+                        <a href="https://github.com/lokesh-dev309" target="_blank" class="hero-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                            </svg>
+                            <span>GITHUB</span>
+                        </a>
+                        <a href="https://linkedin.com/in/lokesh-kumar" target="_blank" class="hero-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                            <span>LINKEDIN</span>
+                        </a>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <div class="hero-cta">
+                        <button class="btn-primary" onclick="scrollToSection('about')">
+                            EXPLORE MY WORK
+                        </button>
+                    </div>
+
+                    <!-- Scroll Indicator -->
+                    <div class="scroll-indicator">
+                        <button class="scroll-btn" onclick="scrollToSection('about')">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"/>
+                                <polyline points="19,12 12,19 5,12"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">ABOUT ME</h2>
+                    <div class="section-label">WHO I AM</div>
+                </div>
+
+                <!-- Bio -->
+                <div class="about-bio card">
+                    <div class="card-header">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <h3 class="card-title">INTRODUCTION</h3>
+                    </div>
+                    <p class="card-content">
+                        Passionate Computer Science Engineering student with expertise in full-stack development. 
+                        Experienced in building scalable web applications using modern technologies and frameworks.
+                    </p>
+                </div>
+
+                <!-- Skills -->
+                <div class="skills-section card">
+                    <h3 class="card-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"/>
+                        </svg>
+                        TECHNICAL SKILLS
+                    </h3>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">FRONTEND</h4>
+                            <div class="skill-tags" id="frontendSkills"></div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">BACKEND</h4>
+                            <div class="skill-tags" id="backendSkills"></div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">DATABASE & TOOLS</h4>
+                            <div class="skill-tags" id="toolsSkills"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="education-section card">
+                    <h3 class="card-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        EDUCATION
+                    </h3>
+                    <div class="education-timeline" id="educationTimeline"></div>
+                </div>
+
+                <!-- Experience & Interests -->
+                <div class="about-grid">
+                    <div class="experience-section card">
+                        <h3 class="card-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            EXPERIENCE
+                        </h3>
+                        <div class="experience-item">
+                            <h4 class="experience-title">Software Engineering Trainee</h4>
+                            <p class="experience-company">Accenture Nordics (Forage)</p>
+                            <p class="experience-type">Training - Job Simulation | 2024</p>
+                            <p class="experience-desc">Completed comprehensive software engineering job simulation covering various aspects of enterprise software development.</p>
+                        </div>
+                    </div>
+
+                    <div class="interests-section card">
+                        <h3 class="card-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                            </svg>
+                            INTERESTS
+                        </h3>
+                        <div class="interests-tags" id="interestsTags"></div>
+                        <div class="achievements-section">
+                            <h4 class="achievements-title">ACHIEVEMENTS</h4>
+                            <ul class="achievements-list" id="achievementsList"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">PROJECTS</h2>
+                    <div class="section-label">SELECTED WORK</div>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">CONTACT</h2>
+                    <div class="section-label">GET IN TOUCH</div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-info-card card">
+                            <h3 class="card-title">CONTACT INFORMATION</h3>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                    <div>
+                                        <h4 class="contact-label">EMAIL</h4>
+                                        <a href="mailto:lokeshnigam04@gmail.com" class="contact-link">lokeshnigam04@gmail.com</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                    <div>
+                                        <h4 class="contact-label">PHONE</h4>
+                                        <a href="tel:+917827464742" class="contact-link">(+91) 7827464742</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                    <div>
+                                        <h4 class="contact-label">LOCATION</h4>
+                                        <p class="contact-text">Faridabad, Haryana, India</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-card card">
+                            <h3 class="card-title">SOCIAL MEDIA</h3>
+                            <div class="social-links">
+                                <a href="https://github.com/lokesh-dev309" target="_blank" class="social-link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                    </svg>
+                                    <span>GitHub @lokesh-dev309</span>
+                                </a>
+                                <a href="https://linkedin.com/in/lokesh-kumar" target="_blank" class="social-link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                        <rect x="2" y="9" width="4" height="12"/>
+                                        <circle cx="4" cy="4" r="2"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="availability-card">
+                            <h3 class="availability-title">AVAILABILITY</h3>
+                            <p class="availability-text">
+                                Currently seeking internship and full-time opportunities in software development. 
+                                Available for freelance projects and collaborations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section card">
+                        <h3 class="card-title">SEND A MESSAGE</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label class="form-label">NAME *</label>
+                                <input type="text" name="name" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">EMAIL *</label>
+                                <input type="email" name="email" class="form-input" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">SUBJECT *</label>
+                                <input type="text" name="subject" class="form-input" placeholder="Project Inquiry" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">MESSAGE *</label>
+                                <textarea name="message" class="form-textarea" rows="6" placeholder="Tell me about your project or inquiry..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-accent">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22,2 15,22 11,13 2,9 22,2"/>
+                                </svg>
+                                <span>SEND MESSAGE</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">LOKESH.DEV</h3>
+                    <p class="footer-description">
+                        Full Stack Developer passionate about creating innovative web solutions and exploring cutting-edge technologies.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://github.com/lokesh-dev309" target="_blank" class="footer-social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/lokesh-kumar" target="_blank" class="footer-social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:lokeshnigam04@gmail.com" class="footer-social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">QUICK LINKS</h4>
+                    <nav class="footer-nav">
+                        <button class="footer-link" onclick="scrollToSection('about')">About</button>
+                        <button class="footer-link" onclick="scrollToSection('projects')">Projects</button>
+                        <button class="footer-link" onclick="scrollToSection('contact')">Contact</button>
+                    </nav>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">CONTACT</h4>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <a href="mailto:lokeshnigam04@gmail.com" class="footer-contact-link">lokeshnigam04@gmail.com</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <a href="tel:+917827464742" class="footer-contact-link">(+91) 7827464742</a>
+                        </div>
+                        <p class="footer-location">Faridabad, Haryana, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Lokesh Kumar. All rights reserved.</p>
+                        <p class="footer-built">Built with HTML, CSS & JavaScript</p>
+                    </div>
+                    <button class="scroll-to-top" onclick="scrollToSection('home')">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="19" x2="12" y2="5"/>
+                            <polyline points="5,12 12,5 19,12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    <p class="modal-type" id="modalType"></p>
+                </div>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <p class="modal-description" id="modalDescription"></p>
+            <div class="modal-technologies">
+                <h4 class="modal-tech-title">ALL TECHNOLOGIES</h4>
+                <div class="modal-tech-tags" id="modalTechnologies"></div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn-accent">VIEW LIVE</button>
+                <button class="btn-primary">VIEW CODE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
